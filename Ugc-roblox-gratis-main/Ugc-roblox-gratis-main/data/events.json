@@ -1,0 +1,215 @@
+{
+ "updatedAt": "2026-11-27T10:05:50.840Z",
+ "items": [
+  {
+   "key": "asset:84933653753631",
+   "id": 84933653753631,
+   "type": "asset",
+   "name": "Blinged-out Balaclava",
+   "description": "Complete all chapters of The Takeback",
+   "createdAt": "2026-11-17T18:11:03.772Z",
+   "placeIds": [],
+   "gameGuess": "The Takeback",
+   "games": [],
+   "url": "https://www.roblox.com/catalog/84933653753631",
+   "image": "https://tr.rbxcdn.com/180DAY-e80185839cb12f02a843bd9ee02ee670/420/420/Hat/Png/noFilter"
+  },
+  {
+   "key": "asset:108758317984059",
+   "id": 108758317984059,
+   "type": "asset",
+   "name": "Diamond Duffel Bag",
+   "description": "Complete the Jailbreak chapter of The Takeback",
+   "createdAt": "2026-11-16T16:20:07.461Z",
+   "placeIds": [],
+   "gameGuess": "Jailbreak",
+   "games": [
+    {
+     "name": "Jailbreak ⛓️‍💥",
+     "placeId": 606849621,
+     "universeId": 245662005,
+     "playing": 7389
+    }
+   ],
+   "url": "https://www.roblox.com/catalog/108758317984059",
+   "image": "https://tr.rbxcdn.com/180DAY-84b85ccc68f23e8377c4ea7314c56c01/420/420/BackAccessory/Png/noFilter"
+  },
+  {
+   "key": "asset:106825313795697",
+   "id": 106825313795697,
+   "type": "asset",
+   "name": "Gold Metallic Comedy Mask",
+   "description": "Complete the Notoriety chapter of The Takeback",
+   "createdAt": "2026-11-16T16:19:36.199Z",
+   "placeIds": [],
+   "gameGuess": "Notoriety",
+   "games": [
+    {
+     "name": "Notoriety: A PAYDAY® Experience",
+     "placeId": 21532277,
+     "universeId": 16680835,
+     "playing": 5737
+    }
+   ],
+   "url": "https://www.roblox.com/catalog/106825313795697",
+   "image": "https://tr.rbxcdn.com/180DAY-aff291af64fa22e60c30a24b7ec2c94c/420/420/FaceAccessory/Png/noFilter"
+  },
+  {
+   "key": "asset:71234189482046",
+   "id": 71234189482046,
+   "type": "asset",
+   "name": "Elbe Jewels Diamond Chain",
+   "description": "Complete the Emergency Hamburg chapter of The Takeback",
+   "createdAt": "2026-11-16T16:18:59.226Z",
+   "placeIds": [],
+   "gameGuess": "Emergency Hamburg",
+   "games": [
+    {
+     "name": "Emergency Hamburg",
+     "placeId": 7711635737,
+     "universeId": 2992873140,
+     "playing": 9443
+    }
+   ],
+   "url": "https://www.roblox.com/catalog/71234189482046",
+   "image": "https://tr.rbxcdn.com/180DAY-dcb7bb317d7e5357999a82218dff7386/420/420/NeckAccessory/Png/noFilter"
+  },
+  {
+   "key": "asset:123100016173083",
+   "id": 123100016173083,
+   "type": "asset",
+   "name": "Dowager of the Federation",
+   "description": "The Wars of Reunification are complete. The Federation is whole once more. She has worn black ever since.",
+   "createdAt": "2026-10-30T02:52:29.066Z",
+   "placeIds": [],
+   "gameGuess": null,
+   "games": [],
+   "url": "https://www.roblox.com/catalog/123100016173083",
+   "image": "https://tr.rbxcdn.com/180DAY-cf31911408caf4435e843f4c2dc40685/420/420/Hat/Png/noFilter"
+  },
+  {
+   "key": "asset:133998533317702",
+   "id": 133998533317702,
+   "type": "asset",
+   "name": "Filipino Developer's Engkanto Horns",
+   "description": "Embrace the mystical allure of the Engkanto with these enchanting horns! This is an award presented to creators for placing in the top 10 entries of a DevRel Filipino community horror challenge.",
+   "createdAt": "2026-10-27T18:37:09.564Z",
+   "placeIds": [],
+   "gameGuess": null,
+   "games": [],
+   "url": "https://www.roblox.com/catalog/133998533317702",
+   "image": "https://tr.rbxcdn.com/180DAY-9534ec4fe95ddf1a4243792eac1c6ea3/420/420/Hat/Png/noFilter"
+  },
+  {
+   "key": "asset:130096248894073",
+   "id": 130096248894073,
+   "type": "asset",
+   "name": "The Amazing Liquefactive Bighead",
+   "description": "Each face is handling a different part of your request.",
+   "createdAt": "2026-10-26T16:10:01.486Z",
+   "placeIds": [],
+   "gameGuess": null,
+   "games": [],
+   "url": "https://www.roblox.com/catalog/130096248894073",
+   "image": "https://tr.rbxcdn.com/180DAY-a2879fe817cc74add369a68af7f95a9c/420/420/Hat/Png/noFilter"
+  },
+  {
+   "key": "asset:108584054274957",
+   "id": 108584054274957,
+   "type": "asset",
+   "name": "Witches Brew-nado",
+   "description": "A refreshing whirlwind of questionable ingredients.",
+   "createdAt": "2026-10-23T15:49:53.466Z",
+   "placeIds": [],
+   "gameGuess": null,
+   "games": [],
+   "url": "https://www.roblox.com/catalog/108584054274957",
+   "image": "https://tr.rbxcdn.com/180DAY-d01a8d05045a78af66151eb607252b50/420/420/BackAccessory/Png/noFilter"
+  },
+  {
+   "key": "asset:89873435761021",
+   "id": 89873435761021,
+   "type": "asset",
+   "name": "Ghostlight Pumpkin Bucket",
+   "description": "For collecting a horrifyingly large amount of candy. Now easier to find in the dark!",
+   "createdAt": "2026-10-21T21:40:08.912Z",
+   "placeIds": [],
+   "gameGuess": null,
+   "games": [],
+   "url": "https://www.roblox.com/catalog/89873435761021",
+   "image": "https://tr.rbxcdn.com/180DAY-fc990dc8ff359068de70196928568101/420/420/BackAccessory/Png/noFilter"
+  },
+  {
+   "key": "asset:126884250250747",
+   "id": 126884250250747,
+   "type": "asset",
+   "name": "Duck-o-Lantern",
+   "description": "A duck in a jack-o'-lantern costume. Earn it through the Halloween quests in Duck Duck and Family Zone before Nov 8.",
+   "createdAt": "2026-10-05T21:23:04.936Z",
+   "placeIds": [],
+   "gameGuess": "Duck Duck",
+   "games": [
+    {
+     "name": "Duck Duck (Tag) 🦆",
+     "placeId": 135486323963203,
+     "universeId": 9825259729,
+     "playing": 75
+    },
+    {
+     "name": "Family Zone",
+     "placeId": 100862092707544,
+     "universeId": 10036955953,
+     "playing": 99
+    }
+   ],
+   "url": "https://www.roblox.com/catalog/126884250250747",
+   "image": "https://tr.rbxcdn.com/180DAY-baa04239534d61d7c0af44d2eefb8f10/420/420/Hat/Png/noFilter"
+  }
+ ],
+ "gameCache": {
+  "The Takeback": null,
+  "Complete the Jailbreak": {
+   "name": "Jailbreak ⛓️‍💥",
+   "placeId": 606849621,
+   "universeId": 245662005,
+   "playing": 7389
+  },
+  "Complete the Notoriety": null,
+  "Complete the Emergency Hamburg": {
+   "name": "Emergency Hamburg",
+   "placeId": 7711635737,
+   "universeId": 2992873140,
+   "playing": 9443
+  },
+  "Duck Duck": {
+   "name": "Duck Duck (Tag) 🦆",
+   "placeId": 135486323963203,
+   "universeId": 9825259729,
+   "playing": 75
+  },
+  "Family Zone": {
+   "name": "Family Zone",
+   "placeId": 100862092707544,
+   "universeId": 10036955953,
+   "playing": 99
+  },
+  "Jailbreak": {
+   "name": "Jailbreak ⛓️‍💥",
+   "placeId": 606849621,
+   "universeId": 245662005,
+   "playing": 7389
+  },
+  "Emergency Hamburg": {
+   "name": "Emergency Hamburg",
+   "placeId": 7711635737,
+   "universeId": 2992873140,
+   "playing": 9443
+  },
+  "Notoriety": {
+   "name": "Notoriety: A PAYDAY® Experience",
+   "placeId": 21532277,
+   "universeId": 16680835,
+   "playing": 5737
+  }
+ }
+}
